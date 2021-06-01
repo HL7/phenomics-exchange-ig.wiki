@@ -30,7 +30,7 @@ This will create a directory called ``input-cache`` with the publisher tool.
 ## Creating the output
 
 ```
-$./_geneonce.sh
+$./_genonce.sh
 ```
 
 The output files are placed in a new directory called ``output``.
