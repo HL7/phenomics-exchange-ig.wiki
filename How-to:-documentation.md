@@ -14,4 +14,6 @@ Description: "This profile stipulates that a FHIR Condition must have a codeable
 
 We add a file to the ``inputs/pagecontent`` subdirectory. The name of the file must correspond to the FHIR element. In this case, we want
 ``input/pagecontent/StructureDefinition-Disease-intro.md``. The file is written in markdown, and it will get automatically added to the
-``file:///.../.../GIT/core-ig/output/StructureDefinition-Disease.html`` page. It is also possible to add ``*-header.md`` and ``*-footer.md`` pages.
+``file:///.../.../GIT/core-ig/output/StructureDefinition-Disease.html`` page. It is also possible to add ``*-notes.md``, which will appear at the end of the page.
+
+* See http://hl7.org/fhir/uv/shorthand/2020May/sushi.html for more information.
