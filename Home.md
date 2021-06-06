@@ -4,3 +4,5 @@
 
 * [gofsh](https://github.com/phenopackets/core-ig/wiki/gofsh)
 * [sushi](https://github.com/phenopackets/core-ig/wiki/sushi)
+## How To
+* [documentation](How to: documentation
