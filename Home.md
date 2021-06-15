@@ -6,3 +6,4 @@
 * [sushi](https://github.com/phenopackets/core-ig/wiki/sushi)
 ## How To
 * [documentation](https://github.com/phenopackets/core-ig/wiki/How-to:-documentation)
+* [githubio-build](https://github.com/phenopackets/core-ig/wiki/githubio-build)
